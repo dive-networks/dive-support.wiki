@@ -1,6 +1,6 @@
 # DIVE Media Computer Network Configuration
 
-Version 1.0 -- 2015-09-10
+2015-09-10.002
 
 # About
 DIVE Media Computer (a.k.a. DIVE engines) are configured, by default, to use DHCP ethernet networking. This is the recommended configuration, as it is most robust across different router configurations. 
@@ -19,26 +19,29 @@ You can override the default network settings in two different ways:
 # Customizing Network Settings via USB Disk-on-key
 DIVE Media Computers are programmed to accept new network settings provided in a specially-named text file on a USB disk-on-key.
 
-## Preparation
-1. Copy one of the sample files "dive-network-config.sample.*" provided by on the DIVE USB disk-on-key as a starting point for your custom network settings. The "dhcp-ethernet" sample is recommended as the simplest starting point. Work with your IT department to customize the network settings. The full set of supported values is described below. Do not add WiFi settings unless you require wireless networking.
+## How to Prepare Your Settings
+1. Copy one of the [sample files](https://github.com/dive-networks/dive-support/tree/master/net-config) as a starting point for your custom network settings. The [DHCP Ethernet example](https://github.com/dive-networks/dive-support/blob/master/net-config/dive-network-config.sample.dhcp-ethernet.txt) is the simplest starting point. 
 
-2. Save your custom settings on the USB disk in the file named "dive-network-config.txt". All other files on the USB disk will be ignored.
+2. Work with your IT department to customize the network settings to your needs. The full set of supported values is described below. Don't bother adding WiFi settings unless you're sure you require wireless networking.
 
-3. Edit the `network_settings_revision: xxxx` value within the file to be sure it is a new value, i.e. different from the last value used on this particular DIVE Media Computer. This is a safety measure; DIVE won't overwrite network settings until you explicitly enter a new value. The value can be anything, but usually a date makes good sense. For example, `2015-09-10.001`.
+3. Save your custom settings on a USB disk-on-key in a file named "dive-network-config.txt". The disk should be formatted with FAT16 or FAT32. Don't worry about any other files on the disk, as they will be ignored.
 
-4. Plug in an ethernet cable, if you are planning to use ethernet.
+4. Edit the `network_settings_revision: xxxx` value within the file to be sure it is a new value, i.e. different from the last value used on this particular DIVE Media Computer. This is a safety measure; DIVE won't overwrite network settings until you explicitly enter a new value. The value can be any string, but usually a date makes good sense. For example, `2015-09-10.001`.
 
-5. Turn on the DIVE Media Computer and wait 2 minutes to give DIVE time to start.
+## How to Apply Custom Settings 
+1. Plug in an ethernet cable to the DIVE Media Computer, if you are planning to use ethernet.
 
-6. Insert the USB disk into any of the USB ports on the DIVE Media Computer. 
+2. Turn on the DIVE Media Computer and wait 2 minutes to give DIVE time to start.
 
-7. Wait for the screen to flash and for DIVE to start up. This usually happens within 30 seconds, but if you don't see a flash you can wait as long as 60 seconds.
+3. Insert the USB disk into any of the USB ports on the DIVE Media Computer. 
 
-8. Remove the USB disk.
+4. Wait for the screen to flash and for DIVE to start up. This usually happens within 30 seconds, but if you don't see a flash you can wait as long as 60 seconds.
 
-9. DIVE will apply the new network settings and attempt to reconnect to your local network. If all goes well you will see DIVE start up properly and begin streaming new content. 
+5. Remove the USB disk.
 
-You can redo this process as many times as you want on a given DIVE Media Computer. You don't need to reboot the computer between attempts; just remove the USB disk, edit your settings file, and plug the USB disk back in, following steps 6 through 8. Remember, though, you must enter a new `network_settings_revision` value each time, or your new settings will be ignored.
+During step 4 DIVE will apply the new network settings and attempt to reconnect to your local network. If all goes well you will see DIVE start up properly and begin streaming new content. 
+
+You can redo this process as many times as you want on a given DIVE Media Computer. You don't need to reboot the computer between attempts; just remove the USB disk, edit your settings file, and plug the USB disk back in, following steps 3, 4, and 5. Remember, though, you must enter a new `network_settings_revision` value each time, or your new settings will be ignored.
 
 
 ## Troubleshooting
