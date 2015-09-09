@@ -1,7 +1,3 @@
-# DIVE Media Computer Network Configuration
-
-2015-09-10.002
-
 # About
 DIVE Media Computer (a.k.a. DIVE engines) are configured, by default, to use DHCP ethernet networking. This is the recommended configuration, as it is most robust across different router configurations. 
 
