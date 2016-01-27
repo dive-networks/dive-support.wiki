@@ -1,5 +1,5 @@
 # About
-DIVE Media Computer (a.k.a. DIVE engines) are configured, by default, to use DHCP ethernet networking. This is the recommended configuration, as it is most robust across different router configurations. 
+DIVE Media Computers are configured, by default, to use DHCP ethernet networking. This is the recommended configuration, as it is most robust across different router configurations. 
 
 Ethernet is strongly recommended instead of wireless networking in order to provide the most stable connection and sufficient bandwidth for streaming media such as YouTube videos.
 
