@@ -7,10 +7,9 @@ Ethernet is strongly recommended instead of wireless networking in order to prov
 # Methods for Customizing Your Network Settings
 You can override the default network settings in two different ways:
 
-1. DIVE operators can remotely apply network settings on your behalf. This is the most convenient approach in cases where you do not expect to change network settings frequently. However this approach only works when your DIVE Media Computer is already online, and it carries the risk of stranding your Media Computer offline if the custom settings are incorrect.
+1. You can apply customized settings of your own via USB disk-on-key, as described below. This is the recommended approach, and it's more convenient if you need to change network settings frequently, and/or have complex settings. This approach is also useful if you are entering WiFi settings, since it does not require you to disclose WiFi passwords to anyone outside your own company.
 
-2. You can apply customized settings of your own via USB disk-on-key, as described below. This is the recommended approach, and it's more convenient if you need to change network settings frequently, and/or have complex settings. This approach is also useful if you are entering WiFi settings, since it does not require you to disclose WiFi passwords to anyone outside your own company.
-
+2. DIVE operators can remotely apply network settings on your behalf. This is useful in cases where you do not expect to change network settings frequently, or when the device is physically hard to reach. However this approach only works when your DIVE Media Computer is already online, and it carries the risk of stranding your Media Computer offline if the custom settings are incorrect.
 
 # Customizing Network Settings via USB Disk-on-key
 DIVE Media Computers are programmed to accept new network settings provided in a specially-named text file on a USB disk-on-key.
@@ -47,6 +46,7 @@ While the configuration process is quite reliable, sometimes DIVE fails to conne
 * Make sure the settings filename is correct, as described above
 * Plug the Media Computer in to ethernet, if that's what you intend to use
 * WiFi passwords and SSID values are case-sensitive, and spaces matter
+* Enclose WiFi passwords with straight quotation marks like this: `"pass word"`. Note that some versions of the Mac OS X will auto-correct straight quotation marks into curly quotation marks, and these will not work.
 * If you are using a USB disk other than the one provided by DIVE staff, make sure it is formatted with FAT16 or FAT32
 * The contents of the file must conform to the YAML specification. The easiest way to do this is to copy the example file.
 
@@ -82,6 +82,7 @@ Here is the full list of supported networking parameters, together with example 
     ethernet_dns_nameservers: 8.8.8.8  8.8.4.4
 
     wifi_network_1_ssid: "myhouse"
+    wifi_network_1_ssid_hidden: false | true
     wifi_network_1_password: "MyPassword Is Soooo Tricky!"
     wifi_network_1_mode: dhcp
     wifi_network_1_static_ip_address: 192.168.2.55
@@ -90,5 +91,6 @@ Here is the full list of supported networking parameters, together with example 
     wifi_network_1_dns_nameservers: 8.8.8.8  8.8.4.4
 
     wifi_network_2_ssid: "neighbor's house"
+    wifi_network_1_ssid_hidden: true | false
     wifi_network_2_password: "Let Me In!"
     wifi_network_2_mode: dhcp
