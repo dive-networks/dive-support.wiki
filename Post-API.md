@@ -18,7 +18,7 @@ DIVE's Post API enables you to automate the publication process.
 
 Several endpoints make up the API—Click on an endpoint to get to its dedicated page:
 
-- [`/add_post`](./add_post.md)
+- [`/add_post`](./Post-API-Add-Post)
 - [`/get_post`](./get_post.md)
 - [`/get_posts`](./get_posts.md)
 - [`/update_post`](./update_post.md)
