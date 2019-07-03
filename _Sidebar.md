@@ -2,15 +2,15 @@
 
 ### [DIVE Media Computer Network Configuration](https://github.com/dive-networks/dive-support/wiki/DIVE-Media-Computer-Network-Configuration)
 
-* [Post API](https://github.com/dive-networks/dive-support/wiki/Post-API)
-  * [/add_media_upload_request](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Media-Upload-Request)
-  * [/get_media_upload_request](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Media-Upload-Request)
-  * [/get_content_zones](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Content-Zones)
-  * [/get_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Post)
-  * [/get_posts](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Posts)
-  * [/update_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Update-Post)
-  * [/delete_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Delete-Post)
-  * [/add_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Post)
+### [Post API:](https://github.com/dive-networks/dive-support/wiki/Post-API)
+  * **[/add_media_upload_request](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Media-Upload-Request)**
+  * **[/get_media_upload_request](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Media-Upload-Request)**
+  * **[/get_content_zones](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Content-Zones)**
+  * **[/get_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Post)**
+  * **[/get_posts](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Posts)**
+  * **[/update_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Update-Post)**
+  * **[/delete_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Delete-Post)**
+  * **[/add_post](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Post)**
     * [Text](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Post-Example---Text)
     * [Text and Image](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Post-Example---Text-and-Image)
     * [Image](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Post-Example---Image)
