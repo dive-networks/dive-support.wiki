@@ -1,5 +1,7 @@
-* [Home](https://github.com/dive-networks/dive-support/wiki)
-* [DIVE Media Computer Network Configuration](https://github.com/dive-networks/dive-support/wiki/DIVE-Media-Computer-Network-Configuration)
+### [Home](https://github.com/dive-networks/dive-support/wiki)
+
+### [DIVE Media Computer Network Configuration](https://github.com/dive-networks/dive-support/wiki/DIVE-Media-Computer-Network-Configuration)
+
 * [Post API](https://github.com/dive-networks/dive-support/wiki/Post-API)
   * [/add_media_upload_request](https://github.com/dive-networks/dive-support/wiki/Post-API-Add-Media-Upload-Request)
   * [/get_media_upload_request](https://github.com/dive-networks/dive-support/wiki/Post-API-Get-Media-Upload-Request)
