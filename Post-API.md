@@ -19,13 +19,13 @@ DIVE's Post API enables you to automate the publication process.
 Several endpoints make up the API—Click on an endpoint to get to its dedicated page:
 
 - [`/add_post`](./Post-API-Add-Post)
-- [`/get_post`](./get_post.md)
-- [`/get_posts`](./get_posts.md)
-- [`/update_post`](./update_post.md)
-- [`/delete_post`](./delete_post.md)
-- [`/add_media_upload_request`](./add_media_upload_request.md)
-- [`/get_media_upload_request`](./get_media_upload_request.md)
-- [`/get_content_zones`](./get_content_zones.md)
+- [`/get_post`](./Post-API-Get-Post)
+- [`/get_posts`](./Post-API-Get-Posts)
+- [`/update_post`](./Post-API-Update-Post)
+- [`/delete_post`](./Post-API-Delete-Post)
+- [`/add_media_upload_request`](./Post-API-Add-Media-Upload-Request)
+- [`/get_media_upload_request`](./Post-API-Get-Media-Upload-Request)
+- [`/get_content_zones`](./Post-API-Get-Content-Zones)
 
 ### Notes
 
