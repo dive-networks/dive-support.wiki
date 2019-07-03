@@ -5,7 +5,7 @@ DIVE's Post API enables you to automate the publication process.
 #### Table of Contents
 
 [Endpoints](#endpoints)  
-[Auth method](#auth-method)  
+[Authentication method](#authentication-method)  
 [API Token invalidation](#api-token-invalidation)  
 [`Post` object](#post-object)  
 [`Post` object - fields](#fields)  
