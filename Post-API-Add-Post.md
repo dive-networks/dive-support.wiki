@@ -102,7 +102,7 @@ HTTP/1.1 201 Created
 ## More examples
 
 Templates:
-- [Text](./add_post_examples/text.md)
+- [Text](./Post-API-Add-Post-Text)
 - [Text and Image](./add_post_examples/text_and_image.md)
 - [Image](./add_post_examples/image.md)
 - [Embedded Web Page](./add_post_examples/embedded_web_page.md)
